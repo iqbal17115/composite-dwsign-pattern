@@ -1,0 +1,10 @@
+{
+    "name": "iqbal/composite-pattern",
+    "description": "Example of Composite Design Pattern in PHP",
+    "autoload": {
+        "psr-4": {
+            "App\\Composite\\": "src/"
+        }
+    },
+    "require": {}
+}
